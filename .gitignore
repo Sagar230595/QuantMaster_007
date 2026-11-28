@@ -222,3 +222,4 @@ __marimo__/
 
 # Environment variables & API keys
 .env
+.env.example
